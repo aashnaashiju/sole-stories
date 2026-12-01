@@ -465,6 +465,15 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
 .site-footer a { color: var(--accent-ink); }
 
 :root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+/* ---------- Layout without AI images ---------- */
+.closing-media img { aspect-ratio: 16 / 7; }
+@media (max-width: 860px) { .closing-media img { aspect-ratio: 4 / 3; } }
+.what-media .wide img { aspect-ratio: 4 / 5; }
+.look:nth-child(even) { margin-top: 0; }
+.care-grid { grid-template-columns: 1fr; max-width: 860px; }
+.closing .wrap { padding-top: clamp(4rem, 9vw, 7rem); }
+.type-card:not(:has(.img)) { grid-template-rows: none; align-content: start; background: var(--surface); padding: 1.25rem; }
 </style>
 </head>
 <body>
@@ -477,7 +486,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#history">History</a></li>
-        <li><a href="#styles">Sneaker Styles</a></li>
+        <li><a href="#styles">Styles</a></li>
         <li><a href="#fashion">Fashion</a></li>
         <li><a href="#anatomy">Anatomy</a></li>
         <li><a href="#care">Care</a></li>
@@ -495,18 +504,17 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
           <span class="label">Issue 01</span>
           <span class="label" style="color: var(--muted)">Fashion Basics · NIFT Hyderabad</span>
         </div>
-        <h1 id="hero-title">Step into the <em>world</em> of sneakers</h1>
-        <p class="tagline">More than shoes. A culture, a statement, a way of life.</p>
-        <p class="subtitle">Exploring the design, history, culture, comfort, and creativity behind sneakers.</p>
+        <h1 id="hero-title">A closer look at <em>sneakers</em></h1>
+        <p class="tagline">The shoes I wear almost every day, and what I found out about them.</p>
+        <p class="subtitle">Where they came from, the main styles, how people wear them, what they are made of, and how to look after a pair.</p>
         <p class="hero-credit">
           <a href="#about-author">A blog by Aashna A Shiju</a>
           <span>Fashion Communication | NIFT Hyderabad</span>
         </p>
       </div>
       <figure class="hero-media">
-        <img src="images/hero.jpg" width="1376" height="768"
-             alt="A pair of white retro leather sneakers with terracotta heel tabs and gum-toned soles, resting on a pale plaster plinth in soft window light.">
-        <figcaption>AI-generated image</figcaption>
+        <img src="images/hero-veja.jpg" width="720" height="1280" loading="lazy" style="object-position: 50% 40%" alt="A car boot piled high with colourful Veja low-top sneakers in pink, purple, lime, silver, black and white.">
+        <figcaption>Veja campaign image, via Pinterest</figcaption>
       </figure>
     </div>
   </section>
@@ -514,10 +522,10 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
   <div class="intro">
     <div class="wrap">
       <div class="intro-grid">
-        <p class="intro-lede">Sneakers are more than just footwear. They represent comfort, creativity, identity, and culture.</p>
+        <p class="intro-lede">I picked sneakers because I own more of them than any other kind of shoe, and I realised I knew almost nothing about them.</p>
         <div class="prose">
-          <p>From timeless classics to bold contemporary designs, sneakers have become an essential part of the modern wardrobe. Join me as I explore their history, styles, construction, and influence on fashion.</p>
-          <p>This blog is my Fashion Basics project as a first-year Fashion Communication student. Each section looks at sneakers from a different angle: what they are, where they came from, the shapes they take, how we style them, how they are built, and how to make a good pair last.</p>
+          <p>Before starting, I could tell a high-top from a low-top and that was about it. I did not know the first rubber soles cracked in the cold, or that the most famous basketball shoe was first sold in brown. This blog is what I learned along the way.</p>
+          <p>It is my Fashion Basics project for first year at NIFT Hyderabad. It starts with the basics and the history, then moves to styles and styling, and ends with how a sneaker is built and how to care for one.</p>
         </div>
       </div>
 
@@ -526,22 +534,22 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
           <div class="img"><img src="images/tl-1916.jpg" width="1600" height="992" loading="lazy" alt="A pair of worn cream canvas lace-up sneakers from 1916 displayed in a museum case."></div>
           <span class="label">Feature</span>
           <h3>History of Sneakers</h3>
-          <p>From rubber experiments to basketball courts and city streets.</p>
+          <p>Rubber that melted in summer, early tennis shoes, and the first basketball shoe.</p>
           <span class="more">Read the timeline →</span>
         </a>
         <a class="feature-card" href="#styles">
-          <div class="img"><img src="images/retro.jpg" width="1200" height="896" loading="lazy" alt="A retro-style running sneaker in cream nylon with terracotta and tan suede overlays and a gum sole."></div>
+          <div class="img"><img src="images/feature-af1.jpg" width="1030" height="1280" loading="lazy" style="object-position: 40% 50%" alt="A giant green, orange and red Nike Air Force 1 sneaker standing on its heel beside a person in a trench coat and red beret."></div>
           <span class="label">Guide</span>
           <h3>Explore Sneaker Styles</h3>
-          <p>Six silhouettes, from everyday low-tops to statement platforms.</p>
+          <p>The six shapes you see most often, and what each one is good for.</p>
           <span class="more">See the styles →</span>
         </a>
         <a class="feature-card" href="#fashion">
           <div class="img"><img src="images/tl-harajuku.jpg" width="1600" height="1067" loading="lazy" style="object-position: 30% 50%" alt="Street-style photograph in Harajuku, Tokyo, of a person in an orange puffer jacket, checked trousers and chunky sneakers."></div>
           <span class="label">Culture</span>
-          <h3>Sneakers and Culture</h3>
-          <p>How streetwear, music and personal style made sneakers fashion.</p>
-          <span class="more">Get styled →</span>
+          <h3>Sneakers and Fashion</h3>
+          <p>Four easy ways to wear them, and the small details that change a look.</p>
+          <span class="more">See the looks →</span>
         </a>
       </div>
     </div>
@@ -553,20 +561,18 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <div class="section-head">
         <span class="label">Section 01</span>
         <h2 id="what-title">What are sneakers?</h2>
-        <p class="standfirst">A flexible sole, a soft upper, and room for endless reinvention.</p>
+        <p class="standfirst">The short answer: a soft upper on a flexible rubber or foam sole.</p>
       </div>
 
       <div class="what-grid">
         <div class="what-media">
           <figure class="tall">
-            <img src="images/classic-white.jpg" width="928" height="1152" loading="lazy"
-                 alt="A pair of classic white canvas low-top sneakers on rumpled linen; one stands upright and the other lies on its side showing the ridged sole.">
-            <figcaption>The classic white canvas low-top: rubber toe cap, flat laces and a flexible sole. <span class="ai-tag">AI-generated image.</span></figcaption>
+            <img src="images/what-samba.jpg" width="736" height="981" loading="lazy" alt="A pair of burgundy leather Adidas Samba sneakers with white stripes and gum soles, lying on a white bedsheet.">
+            <figcaption>A classic low-top: the Adidas Samba in burgundy leather with a gum sole. Image via Pinterest.</figcaption>
           </figure>
           <figure class="wide">
-            <img src="images/materials.jpg" width="1200" height="896" loading="lazy"
-                 alt="Macro close-up of a sneaker showing beige canvas, a leather overlay with double stitching, a mesh panel, laces through metal eyelets and a grey rubber sole edge.">
-            <figcaption>Up close: canvas, leather overlays, mesh, metal eyelets, stitching and a rubber sidewall. <span class="ai-tag">AI-generated image.</span></figcaption>
+            <img src="images/what-suede.jpg" width="858" height="1200" loading="lazy" style="object-position: 50% 45%" alt="A hand holding a pair of orange suede Adidas sneakers with brown stripes, metal eyelets and long dark laces.">
+            <figcaption>Up close: suede upper, stitched stripes, metal eyelets and a rubber cupsole. Adidas Spezial campaign image, via Pinterest.</figcaption>
           </figure>
         </div>
 
@@ -574,11 +580,11 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
           <div class="prose">
             <p>Sneakers are a type of footwear with a flexible sole, usually made of rubber or foam, and an upper made from materials such as canvas, mesh, leather or synthetic fabrics. Depending on how they are built, they can be designed for sport, exercise, walking or simply everyday wear.</p>
             <p>They began as functional shoes. Rubber soles gave grip and moved quietly, and lightweight uppers let feet bend and breathe. Over the twentieth century, athletes, musicians, skaters and young people adopted them, and sneakers slowly moved from the sports field into everyday fashion.</p>
-            <p>Today their appeal comes from three things. They are <strong>versatile</strong>: one pair can work with jeans, a dress or a suit. They are <strong>comfortable</strong>, built to be worn all day. And they are <strong>expressive</strong>: colour, shape and material let the wearer say something about who they are.</p>
+            <p>Why do so many people wear them? Mostly because they are comfortable enough for a full day of walking. They also go with nearly everything, and I have worn the same white pair with jeans, a kurta and a skirt. And because they come in so many colours and shapes, the pair you pick says a bit about you.</p>
           </div>
 
           <blockquote class="pullquote">
-            <p>“One shoe, countless ways to express yourself.”</p>
+            <p>One pair, a lot of different outfits.</p>
           </blockquote>
 
           <dl class="facts">
@@ -598,7 +604,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <div class="section-head">
         <span class="label">Section 02</span>
         <h2 id="history-title">A walk through history</h2>
-        <p class="standfirst">How a rubber-soled sports shoe became one of the most worn objects in the world.</p>
+        <p class="standfirst">From a sports shoe with a rubber sole to something almost everyone owns.</p>
       </div>
 
       <ol class="timeline">
@@ -657,7 +663,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
             <div class="txt">
               <h3>From the court to the culture</h3>
               <p>Sneakers spread far beyond the gym. Converse introduced a low-top All Star in 1957, and it became popular in California.<a class="cite" href="#ref-1">[1]</a> Skateboarders adopted canvas low-tops, and musicians wore them on stage in the 1950s and 1960s.<a class="cite" href="#ref-2">[2]</a></p>
-              <p>Running, basketball, skateboarding, music and youth culture each brought sneakers to new audiences. Specialist running shoes, signature basketball shoes and skate shoes multiplied the styles on offer.</p>
+              <p>Each new group that picked them up, from runners to skaters to bands, ended up with shoes made just for them. That is a big part of why there are so many styles today.</p>
             </div>
             <figure>
               <img src="images/tl-cortez.jpg" width="1600" height="1110" loading="lazy" alt="A white leather running sneaker with a red side logo and a blue-striped midsole, displayed on a perforated shop wall.">
@@ -673,10 +679,10 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
             <div class="txt">
               <h3>Streetwear, runways and every wardrobe</h3>
               <p>Sneakers now sit at the centre of streetwear and appear in designer collections and everyday wardrobes. Converse, for example, entered its first fashion collaboration in 2000, with designer John Richmond.<a class="cite" href="#ref-1">[1]</a></p>
-              <p>Old designs keep coming back too. In 2026 Vogue India described the canvas high-top as an “anti-hype” favourite, more than a century after it first appeared on basketball courts.<a class="cite" href="#ref-9">[9]</a></p>
+              <p>Old designs also keep coming back. This year Vogue India called the canvas high-top an “anti-hype” sneaker, which I found funny for a shoe that is more than a hundred years old.<a class="cite" href="#ref-9">[9]</a></p>
             </div>
             <figure>
-              <img src="images/tl-harajuku.jpg" width="1600" height="1067" loading="lazy" alt="Street-style photograph on a wet Harajuku street at night: a person in an orange puffer jacket, checked trousers and chunky trainers.">
+              <img src="images/tl-harajuku.jpg" width="1600" height="1067" loading="lazy" alt="Street-style photograph on a wet Harajuku street at night: a person in an orange puffer jacket, checked trousers and chunky sneakers.">
               <figcaption>Street style in Harajuku, Tokyo, 2018. Photo: Dick Thomas Johnson, CC BY 2.0.</figcaption>
             </figure>
           </div>
@@ -690,15 +696,15 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
     <div class="wrap">
       <div class="section-head">
         <span class="label">Section 03</span>
-        <h2 id="styles-title">Types of sneakers</h2>
-        <p class="standfirst">Six silhouettes every sneaker lover should be able to recognise.</p>
+        <h2 id="styles-title">Sneaker styles</h2>
+        <p class="standfirst">The six I kept coming across while researching.</p>
       </div>
 
       <div class="types">
         <article class="type-card">
-          <div class="img"><img src="images/low-top.jpg" width="1200" height="896" loading="lazy" alt="Side view of an off-white leather low-top sneaker with a beige suede heel panel; the collar sits below the ankle."></div>
+          <div class="img"><img src="images/type-low.jpg" width="974" height="1200" loading="lazy" style="object-position: 50% 30%" alt="Several people in striped socks wearing Adidas Samba low-tops in green, pink, red and cow print."></div>
           <div class="type-head"><h3>Low-top</h3><span class="label">Everyday</span></div>
-          <p>Shoes that sit below the ankle. Their versatile silhouette works well with jeans, shorts, skirts and casual outfits.</p>
+          <p>These stop below the ankle. Probably the easiest to wear, since they go with jeans, shorts, skirts and most casual clothes.</p>
           <dl>
             <div><dt>Height</dt><dd>Below the ankle bone</dd></div>
             <div><dt>Look</dt><dd>Clean, light, easy to style</dd></div>
@@ -707,9 +713,8 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         </article>
 
         <article class="type-card">
-          <div class="img"><img src="images/high-top.jpg" width="1200" height="896" loading="lazy" alt="Side view of a high-top sneaker in black and terracotta leather with a padded collar that rises above the ankle."></div>
           <div class="type-head"><h3>High-top</h3><span class="label">Heritage</span></div>
-          <p>Shoes that extend above the ankle. They are associated with basketball heritage and streetwear.</p>
+          <p>These come up over the ankle. They started on basketball courts and are now a streetwear staple.</p>
           <dl>
             <div><dt>Height</dt><dd>Above the ankle, padded collar</dd></div>
             <div><dt>Roots</dt><dd>Basketball courts</dd></div>
@@ -718,9 +723,9 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         </article>
 
         <article class="type-card">
-          <div class="img"><img src="images/chunky.jpg" width="1200" height="896" loading="lazy" alt="Side view of a chunky sneaker with a thick, wavy, layered sole and a beige, grey and white upper with a terracotta heel accent."></div>
+          <div class="img"><img src="images/type-chunky.jpg" width="736" height="1064" loading="lazy" style="object-position: 50% 75%" alt="A huge grey FILA sneaker with a thick sculpted sole, next to a model leaning against it."></div>
           <div class="type-head"><h3>Chunky</h3><span class="label">Statement</span></div>
-          <p>Shoes with thick, substantial soles that create a bold silhouette and make a strong fashion statement.</p>
+          <p>Big, thick, often layered soles. They are hard to miss, which is the whole point.</p>
           <dl>
             <div><dt>Sole</dt><dd>Thick, sculpted, often layered</dd></div>
             <div><dt>Look</dt><dd>Bold and exaggerated</dd></div>
@@ -729,9 +734,8 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         </article>
 
         <article class="type-card">
-          <div class="img"><img src="images/platform.jpg" width="1200" height="896" loading="lazy" alt="Side view of an off-white canvas sneaker on a tall, flat white platform sole with a thin dark stripe."></div>
-          <div class="type-head"><h3>Platform</h3><span class="label">Height</span></div>
-          <p>Shoes with elevated soles that add height and create a distinctive profile.</p>
+          <div class="type-head"><h3>Platform</h3><span class="label">Playful</span></div>
+          <p>The sole is raised evenly from heel to toe, so you get extra height without a heel.</p>
           <dl>
             <div><dt>Sole</dt><dd>Evenly raised from heel to toe</dd></div>
             <div><dt>Look</dt><dd>Lifted, playful profile</dd></div>
@@ -740,9 +744,9 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         </article>
 
         <article class="type-card">
-          <div class="img"><img src="images/running.jpg" width="1200" height="896" loading="lazy" alt="Side view of a running shoe with a charcoal knit mesh upper, a thick white foam midsole and a terracotta heel tab."></div>
+          <div class="img"><img src="images/type-running.jpg" width="960" height="1280" loading="lazy" style="object-position: 50% 15%" alt="Red and white Adidas Adizero running shoes with thick white foam soles arranged around a model."></div>
           <div class="type-head"><h3>Running</h3><span class="label">Performance</span></div>
-          <p>Footwear designed for running, commonly featuring lightweight uppers, cushioning, and outsoles suited to the activity.</p>
+          <p>Made for running first: a light upper, a lot of cushioning and a grippy sole. Plenty of people just wear them for walking.</p>
           <dl>
             <div><dt>Upper</dt><dd>Light, breathable mesh or knit</dd></div>
             <div><dt>Midsole</dt><dd>Foam cushioning, often thicker at the heel</dd></div>
@@ -751,9 +755,9 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         </article>
 
         <article class="type-card">
-          <div class="img"><img src="images/retro.jpg" width="1200" height="896" loading="lazy" alt="Side view of a slim retro running sneaker with cream nylon panels, terracotta and tan suede overlays and a gum rubber sole."></div>
+          <div class="img"><img src="images/type-retro.jpg" width="800" height="1000" loading="lazy" style="object-position: 50% 50%" alt="Green and pink Adidas ZX retro running sneakers stacked sole to sole between two people's legs."></div>
           <div class="type-head"><h3>Retro</h3><span class="label">Revival</span></div>
-          <p>Modern shoes inspired by earlier designs, often featuring vintage colours, classic shapes, suede or nylon.</p>
+          <p>New shoes that copy older designs, usually in suede or nylon with faded, vintage colours.</p>
           <dl>
             <div><dt>Inspiration</dt><dd>Designs from earlier decades</dd></div>
             <div><dt>Materials</dt><dd>Suede, nylon, gum rubber</dd></div>
@@ -761,7 +765,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
           </dl>
         </article>
       </div>
-      <p class="caption types-note">All six style illustrations are AI-generated product images made for this blog. They show general styles, not real branded products.</p>
+      <p class="caption types-note">Style images are brand campaign photos found via Pinterest (Adidas, FILA). I couldn't find good free photos of a high-top or platform pair.</p>
     </div>
   </section>
 
@@ -771,12 +775,12 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <div class="section-head">
         <span class="label">Section 04</span>
         <h2 id="fashion-title">Sneakers meet fashion</h2>
-        <p class="standfirst">Once kept for sport, sneakers now decide the mood of an outfit.</p>
+        <p class="standfirst">They used to be just for sport. Now they can set the mood of a whole outfit.</p>
       </div>
 
       <div class="fashion-intro">
         <div class="prose">
-          <p>Sneakers changed what “dressed up” means. Many people now choose their shoes first and build the outfit around them. A pair can make a formal look relaxed, give a simple look some edge, or tie colours together.</p>
+          <p>A lot of people, me included, now pick the shoes first and build the outfit around them. The right pair can make a formal look feel relaxed or tie the colours of an outfit together.</p>
         </div>
         <div class="prose">
           <p>Fashion media now treats sneakers as a serious styling tool. Vogue India's guides pair white sneakers with cuffed jeans,<a class="cite" href="#ref-6">[6]</a> tennis sneakers with dresses and skirts,<a class="cite" href="#ref-7">[7]</a> and revived 1980s styles with slim jeans.<a class="cite" href="#ref-8">[8]</a> Here are four ways to style them.</p>
@@ -785,47 +789,47 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
 
       <div class="looks">
         <figure class="look">
-          <div class="img"><img src="images/casual.jpg" width="928" height="1152" loading="lazy" style="object-position: 50% 70%" alt="A person walking on a sunlit stone street in a white T-shirt, light-blue straight-leg jeans and white low-top sneakers."></div>
+          <div class="img"><img src="images/look-casual.jpg" width="1026" height="1280" loading="lazy" style="object-position: 50% 50%" alt="A foot in cuffed blue jeans and a white sock wearing a tan, red and floral Adidas Rivalry low sneaker."></div>
           <figcaption>
-            <h3><span class="num">i.</span>Casual</h3>
-            <p>White sneakers with jeans and a T-shirt. The simplest uniform there is, and it works because the clean white shoe brightens everything around it.</p>
-            <span class="credit">AI-generated image</span>
+            <h3><span class="num">i.</span> Casual</h3>
+            <p>White sneakers, jeans and a T-shirt. Nothing fancy, but the white shoe makes the whole thing look fresh.</p>
+            <span class="credit">Adidas campaign image, via Pinterest</span>
           </figcaption>
         </figure>
         <figure class="look">
-          <div class="img"><img src="images/streetwear.jpg" width="928" height="1152" loading="lazy" style="object-position: 50% 70%" alt="A person on concrete city steps in an oversized charcoal hoodie, wide stone-beige cargo trousers and chunky beige and grey sneakers with terracotta accents."></div>
+          <div class="img"><img src="images/look-street.jpg" width="1024" height="1280" loading="lazy" style="object-position: 50% 75%" alt="A model sitting on the ground in a black track jacket, white crew socks and chunky black Puma sneakers."></div>
           <figcaption>
-            <h3><span class="num">ii.</span>Streetwear</h3>
-            <p>Chunky sneakers with oversized clothing. A heavy sole balances loose, roomy layers so the outfit doesn't look like it is swallowing the wearer.</p>
-            <span class="credit">AI-generated image</span>
+            <h3><span class="num">ii.</span> Streetwear</h3>
+            <p>Chunky sneakers with baggy clothes. The heavy sole balances out the loose layers, so you don't look lost in them.</p>
+            <span class="credit">Puma campaign image, via Pinterest</span>
           </figcaption>
         </figure>
         <figure class="look">
-          <div class="img"><img src="images/feminine.jpg" width="928" height="1152" loading="lazy" style="object-position: 50% 70%" alt="A person walking across a sunlit stone courtyard in a flowing terracotta pleated midi skirt, short white socks and white canvas low-top sneakers."></div>
+          <div class="img"><img src="images/look-pastel.jpg" width="853" height="1280" loading="lazy" style="object-position: 60% 60%" alt="A curved line of pastel and silver Puma sneakers, with legs in slouchy cream socks wearing a silver pair."></div>
           <figcaption>
-            <h3><span class="num">iii.</span>Feminine</h3>
-            <p>Sneakers with dresses or skirts. Flat, sporty shoes against a soft pleated skirt create contrast and make the look feel modern and wearable.</p>
-            <span class="credit">AI-generated image</span>
+            <h3><span class="num">iii.</span> Feminine</h3>
+            <p>Soft pastel colours, slouchy socks, or a skirt or dress. A sporty shoe with something soft is a nice contrast, and you can actually walk around all day in it.</p>
+            <span class="credit">Puma campaign image, via Pinterest</span>
           </figcaption>
         </figure>
         <figure class="look">
-          <div class="img"><img src="images/monochrome.jpg" width="928" height="1152" loading="lazy" style="object-position: 50% 70%" alt="A person against an ivory wall in a tonal beige outfit: cable-knit sweater, tailored trousers and matching beige suede sneakers."></div>
+          <div class="img"><img src="images/look-monochrome.jpg" width="736" height="981" loading="lazy" style="object-position: 50% 40%" alt="Brown suede Puma sneakers with cream panels worn with brown washed jeans against a brick wall."></div>
           <figcaption>
-            <h3><span class="num">iv.</span>Monochrome</h3>
-            <p>Sneakers in the same colour family as the clothes. Here, beige suede meets beige knitwear and tailoring, so the eye travels in one long, unbroken line.</p>
-            <span class="credit">AI-generated image</span>
+            <h3><span class="num">iv.</span> Monochrome</h3>
+            <p>Shoes in the same colour as the clothes, here brown suede with brown jeans. It makes you look taller because nothing breaks the line.</p>
+            <span class="credit">Puma campaign image, via Pinterest</span>
           </figcaption>
         </figure>
       </div>
 
       <div class="details">
-        <h3>The details that shape a look</h3>
+        <h3>Small details that change a look</h3>
         <dl class="details-grid">
           <div><dt>Colour</dt><dd>White feels clean and neutral, black feels sleek, and bright shoes become the focal point of an outfit.</dd></div>
           <div><dt>Texture</dt><dd>Smooth leather looks polished, suede looks soft and vintage, and canvas or mesh feels casual and sporty.</dd></div>
           <div><dt>Silhouette</dt><dd>Slim shoes suit fitted clothes; chunky or platform soles balance wide, oversized shapes.</dd></div>
           <div><dt>Laces</dt><dd>Contrast laces add a pop of colour, flat laces look neat, and loose laces feel relaxed.</dd></div>
-          <div><dt>Materials</dt><dd>Each material changes how a shoe catches light, ages and wrinkles, and so changes the overall mood.</dd></div>
+          <div><dt>Materials</dt><dd>Leather creases, suede scuffs and canvas fades, so the same shoe looks different in each one after a few months.</dd></div>
         </dl>
       </div>
     </div>
@@ -837,7 +841,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <div class="section-head">
         <span class="label">Section 05</span>
         <h2 id="anatomy-title">Inside a sneaker</h2>
-        <p class="standfirst">Every sneaker is a set of layers, and each layer has its own job.</p>
+        <p class="standfirst">A sneaker is basically a few layers stacked together, and each one does a different job.</p>
       </div>
 
       <div class="diagram-wrap">
@@ -925,7 +929,7 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
 
       <div class="materials">
         <h3>Common materials</h3>
-        <p>Designers combine materials to balance comfort, durability, weight and appearance.</p>
+        <p>Most sneakers mix a few of these. It is usually a trade-off between comfort, how long the shoe lasts, weight and looks.</p>
         <dl class="mat-grid">
           <div><dt><span class="swatch" style="background:#E9E1D2"></span>Canvas</dt><dd><b>Upper.</b> A woven cotton fabric that is light, breathable and easy to print or dye. Classic on vulcanised court shoes.</dd></div>
           <div><dt><span class="swatch" style="background:repeating-linear-gradient(45deg,#cfd2d4 0 3px,#8f969b 3px 5px)"></span>Mesh</dt><dd><b>Upper.</b> An open-weave or knitted textile that lets air flow. Common on running shoes.</dd></div>
@@ -944,18 +948,14 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       <div class="section-head">
         <span class="label">Section 06</span>
         <h2 id="care-title">Love your sneakers, make them last</h2>
-        <p class="standfirst">A little care keeps a pair looking good and out of the bin for longer.</p>
+        <p class="standfirst">A bit of care goes a long way, and it keeps shoes out of the bin for longer.</p>
       </div>
 
       <div class="care-grid">
-        <figure>
-          <img src="images/care.jpg" width="928" height="1152" loading="lazy" alt="Overhead view of a clean pair of white leather sneakers on ivory linen beside a wooden brush, a glass bowl, a folded beige cloth, a terracotta cloth, a wooden shoe tree and spare white laces.">
-          <figcaption>A simple care kit beside a clean pair: soft brush, cloths, a bowl for soapy water, a shoe tree and spare laces. <span class="ai-tag">AI-generated image.</span></figcaption>
-        </figure>
 
         <div class="care-text">
           <div class="prose">
-            <p>Dirt, sweat and heat slowly break down the materials in a shoe. Regular, gentle cleaning protects the upper, keeps the sole gripping and stops stains from setting. Caring for sneakers also saves money and cuts waste, because a pair that lasts longer doesn't need replacing as soon.<a class="cite" href="#ref-11">[11]</a></p>
+            <p>Dirt, sweat and heat slowly wear a shoe down. Cleaning them gently every now and then stops stains from setting in and keeps the sole from going slippery. It also saves money, since you don't have to replace them as often.<a class="cite" href="#ref-11">[11]</a></p>
           </div>
 
           <ol class="steps" aria-label="Cleaning routine">
@@ -980,8 +980,8 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
   <!-- ===== CONCLUSION ===== -->
   <section class="closing" id="conclusion" aria-labelledby="closing-title">
     <figure class="closing-media">
-      <img src="images/closing.jpg" width="1376" height="768" loading="lazy" alt="A pair of worn white canvas sneakers with loose laces resting on warm stone steps in golden evening light.">
-      <figcaption>AI-generated image</figcaption>
+      <img src="images/closing-yellow.jpg" width="967" height="1280" loading="lazy" style="object-position: 50% 55%" alt="Looking down at yellow suede Puma sneakers with a phone resting between them showing an outfit photo.">
+      <figcaption>Puma campaign image, via Pinterest</figcaption>
     </figure>
     <div class="wrap">
       <div>
@@ -989,10 +989,9 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
         <h2 id="closing-title">Every pair tells a story</h2>
       </div>
       <div class="prose">
-        <p>Sneakers have travelled a long way from their origins in functional footwear to their place in modern fashion. They bring together design, technology, comfort, sport, and culture in one everyday object.</p>
-        <p>Their variety of shapes, colours, materials, and construction shows how design can influence both function and appearance.</p>
-        <p>Whether simple or bold, classic or contemporary, every pair tells a story through the people who design, wear, and transform it.</p>
-        <p>Step into your own style.</p>
+        <p>Working on this changed how I look at the shoes in my own cupboard. A plain canvas pair now reminds me of rubber that used to melt in the sun and of basketball players in 1917.</p>
+        <p>The biggest thing I learned is how much each small choice matters. The height of the collar, the thickness of the sole or the material of the upper changes both how a shoe works and how it looks.</p>
+        <p>So next time you put on a pair, take a second look. There is probably more to it than you think.</p>
       </div>
       <p class="signoff" aria-label="Step into your own style.">Step into your own style<span>.</span></p>
     </div>
@@ -1008,9 +1007,8 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
       </div>
       <div class="author-text">
         <p class="lead">Hello! I’m Aashna A Shiju, a first-year Fashion Communication student at the National Institute of Fashion Technology, Hyderabad.</p>
-        <p>As a design student, I am interested in exploring fashion, visual storytelling, creativity, and the relationship between design and everyday life.</p>
-        <p>Through this blog, I explore the fascinating world of sneakers, from their history and evolution to their influence on contemporary fashion, culture, and personal style.</p>
-        <p>SOLE STORIES is my creative exploration of how a simple pair of shoes can become a statement of identity, comfort, and self-expression.</p>
+        <p>I am interested in how everyday things, like the clothes and shoes we wear without thinking, are actually full of design decisions.</p>
+        <p>Sole Stories is my first blog. I made it for my Fashion Basics course, and I chose sneakers because they are the one thing I wear every single day.</p>
       </div>
     </div>
   </section>
@@ -1044,13 +1042,20 @@ section[id], [id].anchor { scroll-margin-top: calc(70px + env(safe-area-inset-to
 
         <div>
           <h3>Image credits</h3>
-          <div class="ai-box">
-            <p><strong>AI-generated images (15).</strong> The homepage hero, both images in Section 01, all six style images in Section 03, all four looks in Section 04, the care image in Section 06 and the closing image were generated for this blog with Google's Gemini 3.1 Flash Image model in Figma in October 2026, from prompts I wrote. They are illustrations, not photographs of real people or real branded products.</p>
-            <div class="ai-thumbs" aria-hidden="true">
-              <img src="images/hero.jpg" alt=""><img src="images/classic-white.jpg" alt=""><img src="images/materials.jpg" alt=""><img src="images/low-top.jpg" alt=""><img src="images/high-top.jpg" alt=""><img src="images/chunky.jpg" alt=""><img src="images/platform.jpg" alt=""><img src="images/running.jpg" alt=""><img src="images/retro.jpg" alt=""><img src="images/casual.jpg" alt=""><img src="images/streetwear.jpg" alt=""><img src="images/feminine.jpg" alt=""><img src="images/monochrome.jpg" alt=""><img src="images/care.jpg" alt=""><img src="images/closing.jpg" alt="">
-            </div>
-          </div>
           <ul class="credits">
+            <li><img src="images/hero-veja.jpg" alt="" loading="lazy"><div>Veja campaign image (top of page). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/feature-af1.jpg" alt="" loading="lazy"><div>Nike Air Force 1 campaign image (Styles card). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/what-samba.jpg" alt="" loading="lazy"><div>Adidas Samba photo (Section 01). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/what-suede.jpg" alt="" loading="lazy"><div>Adidas Spezial campaign image (Section 01). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/type-low.jpg" alt="" loading="lazy"><div>Adidas Samba campaign image (Low-top). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/type-chunky.jpg" alt="" loading="lazy"><div>FILA campaign image (Chunky). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/type-running.jpg" alt="" loading="lazy"><div>Adidas Adizero campaign image (Running). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/type-retro.jpg" alt="" loading="lazy"><div>Adidas ZX campaign image (Retro). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/look-casual.jpg" alt="" loading="lazy"><div>Adidas Rivalry campaign image (Casual). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/look-street.jpg" alt="" loading="lazy"><div>Puma campaign image (Streetwear). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/look-pastel.jpg" alt="" loading="lazy"><div>Puma campaign image (Feminine). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/look-monochrome.jpg" alt="" loading="lazy"><div>Puma campaign image (Monochrome). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
+            <li><img src="images/closing-yellow.jpg" alt="" loading="lazy"><div>Puma campaign image (Conclusion). <span class="muted">Found via Pinterest; original photographer not stated. Copyright belongs to the brand. Used here for educational, non-commercial purposes.</span></div></li>
             <li><img src="images/tl-1890s.jpg" alt="" loading="lazy"><div>“Goodyear sneakers, 1890s, Goodyear Rubber Manufacturing Company – Bata Shoe Museum” by Daderot. <span class="muted">CC0 1.0.</span> <a href="https://commons.wikimedia.org/wiki/File:Goodyear_sneakers,_1890s,_Goodyear_Rubber_Manufacturing_Company_-_Bata_Shoe_Museum_-_DSC00745-001.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></li>
             <li><img src="images/tl-1916.jpg" alt="" loading="lazy"><div>“Keds Champion sneaker, woman's, 1916 – Bata Shoe Museum” by Daderot. <span class="muted">CC0 1.0.</span> <a href="https://commons.wikimedia.org/wiki/File:Keds_Champion_sneaker,_woman%27s,_1916_-_Bata_Shoe_Museum_-_DSC00729.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></li>
             <li><img src="images/tl-1929.jpg" alt="" loading="lazy"><div>“Keds basketball sneakers, 1929 – Bata Shoe Museum” by Daderot. <span class="muted">CC0 1.0.</span> <a href="https://commons.wikimedia.org/wiki/File:Keds_basketball_sneakers,_1929_-_Bata_Shoe_Museum_-_DSC00724.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></li>
